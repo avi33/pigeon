@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Pigeon Post",
+    "slug": "pigeon-post",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.pigeonpost",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Pigeon Post needs your location to calculate flight distance for your messages.",
+        "NSLocationAlwaysUsageDescription": "Pigeon Post uses background location to track incoming pigeons."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2C1810"
+      },
+      "package": "com.yourname.pigeonpost",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-asset",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#2C1810"
+        }
+      ]
+    ]
+  }
+}
